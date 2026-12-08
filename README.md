@@ -16,7 +16,7 @@ CC-DVCD 面向中餐烹饪视频的事件定位、中文密集描述和结构化
 
 ### 看一个时间轴
 
-下表为「西兰花蒸蛋虾仁」的全部 7 条公开标注。点击时间段可从相应位置打开原视频，由天天相見廚房发布。时长和时间戳采用整数秒。
+下表为「西兰花蒸蛋虾仁」的全部 7 条公开标注。点击时间段可跳转至公开视频的对应位置。时长和时间戳采用整数秒。
 
 | 视频时间（秒） | 中文描述 |
 | --- | --- |
@@ -44,7 +44,7 @@ CC-DVCD 面向中餐烹饪视频的事件定位、中文密集描述和结构化
 
 ## 申请完整数据
 
-如需用于学术研究或复现论文实验，请发送邮件至 [通信作者赵霞（北京工商大学）](mailto:zhaox@btbu.edu.cn?subject=CC-DVCD%20数据访问申请)，主题请注明 **CC-DVCD 数据访问申请**。正文请简述：
+如需用于学术研究或复现论文实验，请联系数据负责人卢振鹏（[2086658409@qq.com](mailto:2086658409@qq.com?subject=CC-DVCD%20数据访问申请)），邮件主题请注明 **CC-DVCD 数据访问申请**。正文请简述：
 
 1. 申请人姓名、单位及可联系的邮箱。
 2. 研究项目与预期用途。
@@ -56,4 +56,4 @@ CC-DVCD 面向中餐烹饪视频的事件定位、中文密集描述和结构化
 
 于重重、卢振鹏、陈贺飞、赵霞、吴静珠。《中餐烹饪视频的大语言模型增强多模态密集描述与菜谱生成方法》。
 
-CC-DVCD pairs temporal segments with Chinese descriptions of cooking actions. This repository provides three illustrative examples with 25 event captions. For academic access to the full dataset, email the corresponding author with your affiliation, research purpose, and a list of the materials you need.
+CC-DVCD pairs temporal segments with Chinese descriptions of cooking actions. This repository provides three illustrative examples with 25 event captions. For academic access to the full dataset, email Lu Zhenpeng at [2086658409@qq.com](mailto:2086658409@qq.com?subject=CC-DVCD%20Dataset%20Access%20Request) with your affiliation, research purpose, and a list of the materials you need.
